@@ -28,8 +28,7 @@ zinit light Aloxaf/fzf-tab
 zinit snippet OMZL::git.zsh
 zinit snippet OMZP::git
 zinit snippet OMZP::sudo
-zinit snippet OMZP::archlinux
-zinit snippet OMZP::aws
+zinit snippet OMZP::common-aliases
 zinit snippet OMZP::command-not-found
 
 # Load completions
@@ -72,3 +71,4 @@ alias zed='zeditor'
 
 # Shell integrations (Removed zoxide)
 eval "$(fzf --zsh)"
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
