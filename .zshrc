@@ -32,7 +32,6 @@ zinit light Aloxaf/fzf-tab
 zinit snippet OMZL::git.zsh
 zinit snippet OMZP::git
 zinit snippet OMZP::sudo
-zinit snippet OMZP::common-aliases
 zinit snippet OMZP::command-not-found
 
 # Load completions
@@ -71,8 +70,20 @@ zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 alias ls='ls --color'
 alias vim='vim'
 alias c='clear'
-alias zed='zeditor'
+alias grep='rg'
+alias lg="lazygit"
+alias find='fd'
 
 # Shell integrations (Removed zoxide)
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
 eval "$(fzf --zsh)"
+
+# bun completions
+[ -s "/home/illumino-dev/.bun/_bun" ] && source "/home/illumino-dev/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+bindkey "^[[1;5C" forward-word
+bindkey "^[[1;5D" backward-word
