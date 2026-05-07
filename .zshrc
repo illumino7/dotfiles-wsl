@@ -68,11 +68,12 @@ zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 
 # Aliases
 alias ls='ls --color'
-alias vim='vim'
+alias vim='vi'
 alias c='clear'
 alias grep='rg'
 alias lg="lazygit"
 alias find='fd'
+alias python='python3'
 
 # Shell integrations (Removed zoxide)
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
@@ -87,3 +88,6 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 bindkey "^[[1;5C" forward-word
 bindkey "^[[1;5D" backward-word
+
+#tools
+export PATH="/home/illumino-dev/.local/bin:$PATH"
